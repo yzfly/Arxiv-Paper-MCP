@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/yzfly-arxiv-paper-mcp-badge.png)](https://mseep.ai/app/yzfly-arxiv-paper-mcp)
+
 # ArXiv Paper MCP
 
 一个基于 arXiv 的论文检索与内容解析工具。支持 Model Context Protocol (MCP) 标准，提供论文搜索、PDF链接获取和内容解析功能。
